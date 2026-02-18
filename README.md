@@ -1,6 +1,8 @@
 # Executive-Sales-Dashboard-Power-BI
 
-![Dashboard Preview](images/dashboard-preview.png)
+<p align="center">
+  <img src="Executive-Sales-Dashboard-Power-BI-Screenshot.png" alt="Executive-Sales-Dashboard-Power-BI-Screenshot" width="80%" />
+</p>  
 
 ---
 
@@ -65,7 +67,10 @@ The dashboard is built using a **star schema data model**, ensuring scalability,
 
 ### Data Model Diagram
 
-![Data Model](images/data-model.png)
+<p align="center">
+  <img src="Data Model for Sales-data-MS-Power-BI-Screenshot.png" alt="Data Model for Sales-data-MS-Power-BI-Screenshot" width="80%" />
+</p>  
+
 
 ---
 
